@@ -117,6 +117,7 @@ class Solution {
 | [0279-perfect-squares](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0282-expression-add-operators) |
 | [0292-nim-game](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0672-bulb-switcher-ii) |
@@ -1030,6 +1031,7 @@ class Solution {
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
