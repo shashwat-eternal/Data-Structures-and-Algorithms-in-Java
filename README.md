@@ -348,6 +348,7 @@ class Solution {
 | [2262-total-appeal-of-a-string](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2262-total-appeal-of-a-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3700-number-of-zigzag-arrays-ii) |
 ## Array
@@ -460,6 +461,7 @@ class Solution {
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -600,6 +602,7 @@ class Solution {
 | [0304-range-sum-query-2d-immutable](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0304-range-sum-query-2d-immutable) |
 | [1140-stone-game-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1140-stone-game-ii) |
 | [1872-stone-game-viii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1872-stone-game-viii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -1085,4 +1088,8 @@ class Solution {
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0300-longest-increasing-subsequence) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
