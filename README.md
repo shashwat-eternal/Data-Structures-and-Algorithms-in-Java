@@ -228,6 +228,7 @@ class Solution {
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2262-total-appeal-of-a-string](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2301-match-substring-after-replacement) |
