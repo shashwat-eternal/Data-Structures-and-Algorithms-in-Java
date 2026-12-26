@@ -453,6 +453,7 @@ class Solution {
 | [1872-stone-game-viii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1872-stone-game-viii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2029-stone-game-ix) |
 | [2104-sum-of-subarray-ranges](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2104-sum-of-subarray-ranges) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -736,6 +737,7 @@ class Solution {
 | [0221-maximal-square](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0221-maximal-square) |
 | [0289-game-of-life](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0289-game-of-life) |
 | [0304-range-sum-query-2d-immutable](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0304-range-sum-query-2d-immutable) |
+| [1992-find-all-groups-of-farmland](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Simulation
 |  |
@@ -806,6 +808,7 @@ class Solution {
 | [0257-binary-tree-paths](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0672-bulb-switcher-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1992-find-all-groups-of-farmland) |
 | [2685-count-the-number-of-complete-components](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
@@ -830,6 +833,7 @@ class Solution {
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0301-remove-invalid-parentheses) |
 | [0672-bulb-switcher-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0672-bulb-switcher-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1992-find-all-groups-of-farmland) |
 | [2685-count-the-number-of-complete-components](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3568-minimum-moves-to-clean-the-classroom) |
