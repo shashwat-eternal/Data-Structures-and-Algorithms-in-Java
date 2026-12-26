@@ -368,6 +368,7 @@ class Solution {
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2262-total-appeal-of-a-string) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -490,6 +491,7 @@ class Solution {
 | [2301-match-substring-after-replacement](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2301-match-substring-after-replacement) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -609,6 +611,7 @@ class Solution {
 | [1331-rank-transform-of-an-array](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
