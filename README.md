@@ -465,6 +465,7 @@ class Solution {
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2104-sum-of-subarray-ranges) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2256-minimum-average-difference](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2301-match-substring-after-replacement) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -620,6 +621,7 @@ class Solution {
 | [0304-range-sum-query-2d-immutable](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0304-range-sum-query-2d-immutable) |
 | [1140-stone-game-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1140-stone-game-ii) |
 | [1872-stone-game-viii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3739-count-subarrays-with-majority-element-ii) |
