@@ -222,6 +222,7 @@ class Solution {
 | [1844-replace-all-digits-with-characters](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2262-total-appeal-of-a-string](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2301-match-substring-after-replacement) |
@@ -351,6 +352,7 @@ class Solution {
 | [1510-stone-game-iv](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1872-stone-game-viii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2262-total-appeal-of-a-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -538,6 +540,7 @@ class Solution {
 | [0179-largest-number](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/0179-largest-number) |
 | [1386-cinema-seat-allocation](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/1386-cinema-seat-allocation) |
 | [2029-stone-game-ix](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2029-stone-game-ix) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shashwat-eternal/Data-Structures-and-Algorithms-in-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
